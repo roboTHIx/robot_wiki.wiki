@@ -21,7 +21,9 @@ press `Ctrl + B` followed by `D`
 ## Example Autostart Script using Tmux
 
 `tmux new -s turtlesim`
+
 `tmux send -t test "source /opt/ros/galactic/setup.zsh" ENTER`  
+
 `tmux send -t test "ros2 run turtlesim turtlesim_node" ENTER `
 
 
